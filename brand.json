@@ -1,0 +1,12 @@
+{
+  "name": "OpenPremiereXML",
+  "slug": "openpremierexml",
+  "tagline": "Convert an edit list into a Premiere Pro XML timeline with markers.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "related_page": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "primary": "#db2777",
+  "accent": "#fce7f3",
+  "initials": "OP"
+}
